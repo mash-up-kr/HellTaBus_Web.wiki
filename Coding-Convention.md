@@ -19,7 +19,7 @@
 - 함수 컴포넌트의 return값은 무조건 추론이 가능하니 생략해준다.
 
 ```jsx
-// Bed case
+// Bad case
 const ExerciseChoice = ({}: Props):ReactElement => {
   return <div />;
 }
