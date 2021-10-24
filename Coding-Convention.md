@@ -16,14 +16,28 @@
 - 명령적인 로직들은 함수로 추상화하여 웬만하면 선언적으로 사용하자.
 - 변수명이 길어도 좋으니 한눈에 봐도 알아볼 수 있는 최대한 명시적인 변수명을 정해준다.
 
+- 함수 컴포넌트의 return값은 무조건 추론이 가능하니 생략해준다.
+
+```jsx
+// Bed case
+const ExerciseChoice = ({}: Props):ReactElement => {
+  return <div />;
+}
+
+// good case
+const ExerciseChoice = ({}: Props) => {
+  return <div />;
+}
+```
+
 - 이벤트 핸들러를 정의할때 handle + 메서드명로 정의한다.
 
 ```jsx
-function DateTypeToggleButton ({ handleClick }) {
+const DateTypeToggleButton = ({ handleClick }: Props) => {
 	return <button onClick={handleClick} />
 }
 
-function ModalButton ({ handleClick }) {
+const ModalButton = ({ handleClick }: Props) => {
 	return <button onClick={handleClick} />
 }
 
