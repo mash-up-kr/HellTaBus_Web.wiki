@@ -20,7 +20,7 @@
 
 ```jsx
 // Bad case
-const ExerciseChoice = ({}: Props):ReactElement => {
+const ExerciseChoice = ({}: Props): ReactElement => {
   return <div />;
 }
 
