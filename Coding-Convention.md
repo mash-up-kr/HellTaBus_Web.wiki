@@ -32,24 +32,24 @@ const ExerciseChoice = ({}: Props) => {
 
 - 이벤트 핸들러를 정의할때 handle + 메서드명로 정의한다.
 
-```tsx
+```jsx
 const DateTypeToggleButton = ({ handleClick }: Props) => {
-	return <button onClick={handleClick} />
+  return <button onClick={handleClick} />
 }
 
 const ModalButton = ({ handleClick }: Props) => {
-	return <button onClick={handleClick} />
+  return <button onClick={handleClick} />
 }
 
-function Calendar () {
-	const handleClickDateType = () => {}
-  const handleModalOpen = () => {}
+const Calendar = ({}: Props) => {
+  const handleClickDateType = () => {};
+  const handleModalOpen = () => {};
 
-	return (
-		<>
-			<DateTypeToggleButton handleClick={handleClickDateType} />
-			<ModalButton handleClick={handleModalOpen} />
-		</>
-	)
-}
+  return (
+    <>
+      <DateTypeToggleButton handleClick={handleClickDateType} />
+      <ModalButton handleClick={handleModalOpen} />
+    </>
+  );
+};
 ```
