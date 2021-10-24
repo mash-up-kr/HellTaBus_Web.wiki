@@ -24,7 +24,7 @@ const ExerciseChoice = ({}: Props):ReactElement => {
   return <div />;
 }
 
-// good case
+// Good case
 const ExerciseChoice = ({}: Props) => {
   return <div />;
 }
