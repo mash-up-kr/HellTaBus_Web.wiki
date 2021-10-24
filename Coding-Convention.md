@@ -32,7 +32,7 @@ const ExerciseChoice = ({}: Props) => {
 
 - 이벤트 핸들러를 정의할때 handle + 메서드명로 정의한다.
 
-```jsx
+```tsx
 const DateTypeToggleButton = ({ handleClick }: Props) => {
 	return <button onClick={handleClick} />
 }
